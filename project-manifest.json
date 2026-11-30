@@ -358,9 +358,9 @@
   {
     "service": "shed-assembly",
     "slug": "woburn-storage-shed",
-    "title": "8\u00d76 Storage Shed Assembly",
+    "title": "8×6 Storage Shed Assembly",
     "city": "Woburn, MA",
-    "description": "Assembled an 8\u00d76-foot backyard storage shed with double doors, upper windows, and a wood-framed interior\u2014providing space for tools and outdoor equipment.",
+    "description": "Assembled an 8×6-foot backyard storage shed with double doors, upper windows, and a wood-framed interior—providing space for tools and outdoor equipment.",
     "photos": [
       {
         "src": "assets/projects/woburn-storage-shed/01.webp",
@@ -399,9 +399,9 @@
   {
     "service": "shed-assembly",
     "slug": "needham-shed-platform",
-    "title": "8\u00d716 Shed & Platform Assembly",
+    "title": "8×16 Shed & Platform Assembly",
     "city": "Needham, MA",
-    "description": "Built a raised wooden platform and assembled an 8\u00d716-foot storage shed, creating a spacious backyard storage area with double-door access.",
+    "description": "Built a raised wooden platform and assembled an 8×16-foot storage shed, creating a spacious backyard storage area with double-door access.",
     "photos": [
       {
         "src": "assets/projects/needham-shed-platform/01.webp",
@@ -432,9 +432,9 @@
   {
     "service": "gazebo-pergola-assembly",
     "slug": "beverly-pergola",
-    "title": "10\u00d710 Pergola Assembly",
+    "title": "10×10 Pergola Assembly",
     "city": "Beverly, MA",
-    "description": "Assembled a 10\u00d710-foot pergola, creating a defined outdoor space for relaxing and gathering.",
+    "description": "Assembled a 10×10-foot pergola, creating a defined outdoor space for relaxing and gathering.",
     "photos": [
       {
         "src": "assets/projects/beverly-pergola/01.webp",
@@ -484,7 +484,7 @@
     "slug": "randolph-bedroom",
     "title": "Wallpaper, Furniture Assembly & Wall Mounting",
     "city": "Randolph, MA",
-    "description": "Installed brick-pattern wallpaper, assembled furniture, and mounted wall d\u00e9cor to refresh this bedroom.",
+    "description": "Installed brick-pattern wallpaper, assembled furniture, and mounted wall décor to refresh this bedroom.",
     "photos": [
       {
         "src": "assets/projects/randolph-bedroom/01.webp",
@@ -575,6 +575,377 @@
         "height": 769,
         "smallwidth": 640,
         "source": "ACD65F49-BDB5-4859-9975-126061565366_1_105_c.jpeg"
+      }
+    ]
+  },
+  {
+    "service": "furniture-assembly",
+    "slug": "cambridge-storage-bed",
+    "title": "Storage Bed Assembly",
+    "city": "Cambridge, MA",
+    "description": "Assembled a storage bed with a wood-look frame, built-in headboard shelving, and under-bed storage baskets for a Cambridge bedroom.",
+    "photos": [
+      {
+        "src": "assets/projects/cambridge-storage-bed/01.webp",
+        "small": "assets/projects/cambridge-storage-bed/01-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "DB0DBD12-1FED-4B7F-B068-966235ADA1AA.heic"
+      }
+    ]
+  },
+  {
+    "service": "furniture-assembly",
+    "slug": "cohasset-furniture",
+    "title": "Living Room Furniture Assembly",
+    "city": "Cohasset, MA",
+    "description": "Furniture assembly for a bright, open-plan living room in Cohasset, creating a welcoming space for everyday relaxation.",
+    "photos": [
+      {
+        "src": "assets/projects/cohasset-furniture/01.webp",
+        "small": "assets/projects/cohasset-furniture/01-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "9E2AD116-8448-43B3-8E50-C6EB5173A57F.heic"
+      },
+      {
+        "src": "assets/projects/cohasset-furniture/02.webp",
+        "small": "assets/projects/cohasset-furniture/02-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "FC95EB94-AD13-4C9A-ABE5-325387BC0FB5.heic"
+      }
+    ]
+  },
+  {
+    "service": "tv-mounting",
+    "slug": "peabody-tv-mounting",
+    "title": "TV Mounting",
+    "city": "Peabody, MA",
+    "description": "Mounted a television above an electric fireplace console in a Peabody living room, freeing up the console surface and creating a dedicated entertainment area.",
+    "photos": [
+      {
+        "src": "assets/projects/peabody-tv-mounting/01.webp",
+        "small": "assets/projects/peabody-tv-mounting/01-small.webp",
+        "width": 1600,
+        "height": 1200,
+        "source": "0EE48CA2-669E-425C-B6A3-1DECB0876CCE.heic"
+      },
+      {
+        "src": "assets/projects/peabody-tv-mounting/02.webp",
+        "small": "assets/projects/peabody-tv-mounting/02-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "326D1DF3-6BFB-4AA3-A824-BEA0ACE09020.heic"
+      }
+    ]
+  },
+  {
+    "service": "tv-mounting",
+    "slug": "lexington-tv-mounting",
+    "title": "TV Mounting Above a Fireplace",
+    "city": "Lexington, MA",
+    "description": "Mounted a television above a recessed fireplace in a Lexington home, creating a streamlined entertainment area without taking up floor space.",
+    "photos": [
+      {
+        "src": "assets/projects/lexington-tv-mounting/01.webp",
+        "small": "assets/projects/lexington-tv-mounting/01-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "0596A2DB-85FE-413C-AF59-64AA12B20104.heic"
+      },
+      {
+        "src": "assets/projects/lexington-tv-mounting/02.webp",
+        "small": "assets/projects/lexington-tv-mounting/02-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "083287F7-2149-4C2F-95CA-DFA158BED001.heic"
+      },
+      {
+        "src": "assets/projects/lexington-tv-mounting/03.webp",
+        "small": "assets/projects/lexington-tv-mounting/03-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "B497CDA3-232C-4731-9F5F-BE9207D3CE25.heic"
+      }
+    ]
+  },
+  {
+    "service": "shed-assembly",
+    "slug": "taunton-metal-shed",
+    "title": "Metal Storage Shed Assembly",
+    "city": "Taunton, MA",
+    "description": "Assembled a metal storage shed on a raised wooden platform in Taunton, with plywood flooring and a side window for a practical backyard storage space.",
+    "photos": [
+      {
+        "src": "assets/projects/taunton-metal-shed/01.webp",
+        "small": "assets/projects/taunton-metal-shed/01-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "003D54A7-7098-4313-BB06-EFF7A2753D81.heic"
+      },
+      {
+        "src": "assets/projects/taunton-metal-shed/02.webp",
+        "small": "assets/projects/taunton-metal-shed/02-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "35C08C2E-010E-4372-99E3-7A9982E1756B.heic"
+      },
+      {
+        "src": "assets/projects/taunton-metal-shed/03.webp",
+        "small": "assets/projects/taunton-metal-shed/03-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "897F6385-86C9-4E28-A5B3-6D36E40FC652.heic"
+      },
+      {
+        "src": "assets/projects/taunton-metal-shed/04.webp",
+        "small": "assets/projects/taunton-metal-shed/04-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "ACB2D1A2-54AB-4963-87F5-B85A2DFB3653.heic"
+      },
+      {
+        "src": "assets/projects/taunton-metal-shed/05.webp",
+        "small": "assets/projects/taunton-metal-shed/05-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "AD5C6055-F222-4042-9B28-AC411A70F800.heic"
+      }
+    ]
+  },
+  {
+    "service": "fitness-equipment-assembly",
+    "slug": "lynn-elliptical",
+    "title": "Elliptical Assembly",
+    "city": "Lynn, MA",
+    "description": "Assembled an elliptical trainer for a home workout area in Lynn, bringing convenient cardio exercise into the home.",
+    "photos": [
+      {
+        "src": "assets/projects/lynn-elliptical/01.webp",
+        "small": "assets/projects/lynn-elliptical/01-small.webp",
+        "width": 191,
+        "height": 255,
+        "source": "EAA91572-8884-4260-96AB-5D89CDCB9E31.jpeg"
+      },
+      {
+        "src": "assets/projects/lynn-elliptical/02.webp",
+        "small": "assets/projects/lynn-elliptical/02-small.webp",
+        "width": 191,
+        "height": 255,
+        "source": "23DD00F4-0C93-4A55-8A98-CF5FEB463E86.jpeg"
+      }
+    ]
+  },
+  {
+    "service": "cabinet-assembly",
+    "slug": "quincy-bathroom-vanities",
+    "title": "Bathroom Vanity Assembly",
+    "city": "Quincy, MA",
+    "description": "Assembly of two bathroom vanities in Quincy: a double-sink unit and a compact single-sink unit, both with white finishes and drawer storage.",
+    "photos": [
+      {
+        "src": "assets/projects/quincy-bathroom-vanities/01.webp",
+        "small": "assets/projects/quincy-bathroom-vanities/01-small.webp",
+        "width": 1024,
+        "height": 768,
+        "source": "36FE5452-7587-4C89-90CE-E2D25F39B167.jpeg"
+      },
+      {
+        "src": "assets/projects/quincy-bathroom-vanities/02.webp",
+        "small": "assets/projects/quincy-bathroom-vanities/02-small.webp",
+        "width": 1024,
+        "height": 768,
+        "source": "80BA7821-3620-4DBA-9226-E6C158CCDE16.jpeg"
+      }
+    ]
+  },
+  {
+    "service": "furniture-assembly",
+    "slug": "somerville-apartment-furniture",
+    "title": "Apartment Furniture Assembly",
+    "city": "Somerville, MA",
+    "description": "Furniture assembly across the living, dining, and bedroom areas of a Somerville apartment, bringing the rooms together for everyday use.",
+    "photos": [
+      {
+        "src": "assets/projects/somerville-apartment-furniture/01.webp",
+        "small": "assets/projects/somerville-apartment-furniture/01-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "42AC2D95-38C6-43EB-9D48-65B882630619.heic"
+      },
+      {
+        "src": "assets/projects/somerville-apartment-furniture/02.webp",
+        "small": "assets/projects/somerville-apartment-furniture/02-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "65DF5E76-4AE9-44FE-A550-4F84A7C44F1F.heic"
+      },
+      {
+        "src": "assets/projects/somerville-apartment-furniture/03.webp",
+        "small": "assets/projects/somerville-apartment-furniture/03-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "733D0416-57D9-43BB-A57C-78D0F13518CE.heic"
+      },
+      {
+        "src": "assets/projects/somerville-apartment-furniture/04.webp",
+        "small": "assets/projects/somerville-apartment-furniture/04-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "64735BFD-D26A-4585-B850-A39C60E1FC07.heic"
+      },
+      {
+        "src": "assets/projects/somerville-apartment-furniture/05.webp",
+        "small": "assets/projects/somerville-apartment-furniture/05-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "D50F78EB-BCDF-4618-877A-5CC13ACEBB37.heic"
+      }
+    ]
+  },
+  {
+    "service": "tv-mounting",
+    "slug": "somerville-tv-mounting",
+    "title": "Apartment TV Mounting",
+    "city": "Somerville, MA",
+    "description": "Wall-mounted televisions in a Somerville apartment, creating dedicated viewing areas while keeping furniture surfaces available.",
+    "photos": [
+      {
+        "src": "assets/projects/somerville-tv-mounting/01.webp",
+        "small": "assets/projects/somerville-tv-mounting/01-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "3A28705F-4E1F-4F06-AE5C-7CB6F0D5E569.heic"
+      },
+      {
+        "src": "assets/projects/somerville-tv-mounting/02.webp",
+        "small": "assets/projects/somerville-tv-mounting/02-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "A5C51A18-48C9-4109-8EC3-3665E41D684A.heic"
+      },
+      {
+        "src": "assets/projects/somerville-tv-mounting/03.webp",
+        "small": "assets/projects/somerville-tv-mounting/03-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "7C209377-14E9-4DCE-A669-2D76B4397D9E.heic"
+      }
+    ]
+  },
+  {
+    "service": "outdoor-furniture-assembly",
+    "slug": "revere-outdoor-sectional",
+    "title": "Outdoor Sectional Assembly",
+    "city": "Revere, MA",
+    "description": "Assembled an outdoor sectional and matching coffee table on a Revere deck, creating a comfortable seating area for relaxing and gathering outdoors.",
+    "photos": [
+      {
+        "src": "assets/projects/revere-outdoor-sectional/01.webp",
+        "small": "assets/projects/revere-outdoor-sectional/01-small.webp",
+        "width": 1600,
+        "height": 1200,
+        "source": "8F65CDAF-A2D8-4376-9754-B559E5F35909_1_102_o.jpeg"
+      },
+      {
+        "src": "assets/projects/revere-outdoor-sectional/02.webp",
+        "small": "assets/projects/revere-outdoor-sectional/02-small.webp",
+        "width": 1600,
+        "height": 1200,
+        "source": "1F536498-AD05-4917-A3D8-272A625261D2_1_102_o.jpeg"
+      }
+    ]
+  },
+  {
+    "service": "furniture-assembly",
+    "slug": "somerville-bedroom-furniture",
+    "title": "Bedroom Furniture Assembly",
+    "city": "Somerville, MA",
+    "description": "Bedroom furniture assembly in Somerville, featuring a green upholstered bed, bedside tables, and a light wood dresser for a coordinated bedroom setup.",
+    "photos": [
+      {
+        "src": "assets/projects/somerville-bedroom-furniture/01.webp",
+        "small": "assets/projects/somerville-bedroom-furniture/01-small.webp",
+        "width": 1600,
+        "height": 1200,
+        "source": "85F03CBC-2615-4D99-AE6D-483C9CB9F149_1_102_o.jpeg"
+      },
+      {
+        "src": "assets/projects/somerville-bedroom-furniture/02.webp",
+        "small": "assets/projects/somerville-bedroom-furniture/02-small.webp",
+        "width": 1600,
+        "height": 1200,
+        "source": "86DAF709-24AE-42E1-A312-24408317FF2A_1_102_o.jpeg"
+      },
+      {
+        "src": "assets/projects/somerville-bedroom-furniture/03.webp",
+        "small": "assets/projects/somerville-bedroom-furniture/03-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "59B6E03A-CB2D-4B68-8FB8-36FAE38A76D9_1_102_o.jpeg"
+      }
+    ]
+  },
+  {
+    "service": "shed-assembly",
+    "slug": "salem-nh-shed-platform",
+    "title": "Shed Platform Construction",
+    "city": "Salem, NH",
+    "description": "Progress photos of a wooden shed platform in Salem, NH, showing the framing and plywood floor being prepared ahead of shed assembly.",
+    "photos": [
+      {
+        "src": "assets/projects/salem-nh-shed-platform/01.webp",
+        "small": "assets/projects/salem-nh-shed-platform/01-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "56658EC5-6070-45C6-8C4E-5525E3522727_1_102_o.jpeg"
+      },
+      {
+        "src": "assets/projects/salem-nh-shed-platform/02.webp",
+        "small": "assets/projects/salem-nh-shed-platform/02-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "DBAA5C26-5C00-40CE-B101-062A3325EAC6_1_102_o.jpeg"
+      }
+    ]
+  },
+  {
+    "service": "furniture-assembly",
+    "slug": "boston-upholstered-bed",
+    "title": "Bed Assembly",
+    "city": "Boston, MA",
+    "description": "Assembled an upholstered bed with a gray, vertically paneled headboard for a Boston bedroom.",
+    "photos": [
+      {
+        "src": "assets/projects/boston-upholstered-bed/01.webp",
+        "small": "assets/projects/boston-upholstered-bed/01-small.webp",
+        "width": 1200,
+        "height": 1600,
+        "source": "2DD1607A-D6B2-4620-BD37-A1BF202C15D4_1_102_o.jpeg"
+      }
+    ]
+  },
+  {
+    "service": "playset-assembly",
+    "slug": "hyde-park-trampoline",
+    "title": "Trampoline Assembly",
+    "city": "Hyde Park, MA",
+    "description": "Assembled a backyard trampoline with an enclosure net and basketball hoop attachment for a home in Hyde Park.",
+    "photos": [
+      {
+        "src": "assets/projects/hyde-park-trampoline/01.webp",
+        "small": "assets/projects/hyde-park-trampoline/01-small.webp",
+        "width": 769,
+        "height": 1024,
+        "source": "7DE32AB9-2112-457A-9DE5-5285BD6A19ED_1_105_c.jpeg"
+      },
+      {
+        "src": "assets/projects/hyde-park-trampoline/02.webp",
+        "small": "assets/projects/hyde-park-trampoline/02-small.webp",
+        "width": 769,
+        "height": 1024,
+        "source": "7F99BC68-91BE-4171-862F-49E4D670DBC7_1_105_c.jpeg"
       }
     ]
   }
